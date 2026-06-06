@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.head {
+  width: 100%;
+  height: 150px;
+  background-image: linear-gradient(90deg, orange, purple);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.head h1 {
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  font-family: fantasy;
+}
+
+
+.inputs {
+  width: 100%;
+  height: 200px;
+  margin-top: 21px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  
+}
+
+.inputs input {
+  width: 30%;
+  height: 40%;
+  border-radius: 5px;
+  padding: 2px;
+  font-size: 25px;
+  font-weight: bold;
+  border: 1px solid rgba(87, 94, 95, 1);
+  outline: none;
+  
+}
+
+.inputs #selectOption {
+  width: 30%;
+  height: 40%;
+  padding: 2px;
+  font-size: 25px;
+  font-weight: bold;
+  border: 2px;
+  font-size: 25px;
+  font-weight: bold;
+  border: 1px solid rgba(87, 94, 95, 1);
+  outline: none;
+  border-radius: 5px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+
+.displayData {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.displayData input {
+  width: 80%;
+  height: 70%;
+  letter-spacing: 0.5px;
+  font-size: 40px;
+  font-weight: bold;
+  border: 1px solid rgba(87, 94, 95, 1);
+  outline: none;
+  border-radius: 5px;
+  pointer-events: none;
+}
+
+.btn {
+  width: 100%;
+  height: 90px;
+  margin-bottom: 50px;
+  margin-top: 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.btn #calculate {
+  width: 35%;
+  height: 100%;
+  font-size: 29px;
+  font-weight: bold;
+  border: 1px solid green;
+  outline: none;
+  border-radius: 10px;
+  background: white;
+  color: green;
+  transition: .3s ease-in-out;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.btn #calculate:focus {
+  width: 35%;
+  height: 100%;
+  font-size: 30px;
+  font-weight: bold;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  background: green;
+  color: white;
+}
+
+.btn #clr {
+  width: 35%;
+  height: 100%;
+  font-size: 29px;
+  font-weight: bold;
+  border: 1px solid blue;
+  outline: none;
+  border-radius: 10px;
+  background: white;
+  color: blue;
+  transition: .3s ease-in-out;
+  font-family: 'Courier New', Courier, monospace;
+  
+}
+
+.btn #clr:focus {
+  width: 35%;
+  height: 100%;
+  font-size: 30px;
+  font-weight: bold;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  background: blue;
+  color: white;
+  
+}
